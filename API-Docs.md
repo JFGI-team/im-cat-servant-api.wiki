@@ -1,15 +1,15 @@
 ### User
 #### [POST] /user/login
-> ##### Request
+> Request
 > ```
 > id: number;
 > password: string;
 > ```
-> ##### Response
+> Response
 > ```
 > token: string;
 > ```
-> ##### Error Message
+> Error Message
 > ```
 > LOGIN_FAIL: 로그인 실패
 > ```
