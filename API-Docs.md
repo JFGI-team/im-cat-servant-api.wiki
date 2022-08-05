@@ -149,3 +149,21 @@
 > NO_PERMISSION: 맵에 대한 고양이 조회 권한이 없음
 > ```
 ***
+
+#### [PUT] /object/cat/head
+> Request
+> ```
+> mapId: number;
+> catId: number;
+> ```
+> Response
+> ```
+> UPDATE_SUCCESS: 업데이트 성공
+> ```
+> Error Message
+> ```
+> NOT_FOUND: 맵 or 고양이를 찾을 수 없음
+> NO_PERMISSION: 맵에 대한 대표 고양이 설정 권한이 없음
+> ALREADY_SET_HEAD: 이미 대표 고양이로 설정 되어있음
+> ```
+***
