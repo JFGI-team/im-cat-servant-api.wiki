@@ -19,7 +19,7 @@
 #### [GET] /map/list
 > Request
 > ```
-> searchKeyword: string;
+> searchKeyword?: string;
 > limit: number;
 > lastMapId: number;
 > ```
@@ -71,11 +71,26 @@
 ***
 
 ### Object
+#### [GET] /object
+> Request
+> ```
+> objectId: number;
+> ```
+> Response
+> ```
+> objectId: number;
+> colors: string[];
+> directions: ("left" | "front" | "right")[]
+> ```
+> Error Message
+> ```
+> ```
+***
 #### [GET] /object/list
 > Request
 > ```
-> searchKeyword: string;
-> category: string;
+> searchKeyword?: string;
+> category?: string;
 > limit: number;
 > lastMapId: number;
 > ```
