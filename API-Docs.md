@@ -40,6 +40,7 @@
 > INVALID_LAST_MAP_ID : 유효하지 않는 lastMapId 
 > ```
 ***
+
 #### [POST] /map
 > Request
 > ```
@@ -86,6 +87,7 @@
 > ```
 > ```
 ***
+
 #### [GET] /object/list
 > Request
 > ```
@@ -107,5 +109,23 @@
 > ```
 > NOT_FOUND_SEARCH_RESULT: 검색 결과가 없음
 > INVALID_LAST_MAP_ID: 유효하지 않는 lastMapId
+> ```
+***
+
+#### [GET] /object/cat
+> Request
+> ```
+> mapId: number;
+> ```
+> Response
+> ```
+> catId: number;
+> imageUrl: string;
+> ```
+> Error Message
+> ```
+> NOT_FOUND_MAP: 맵이 존재하지 않음
+> NO_PERMISSION: 맵에 대한 고양이 뽑기 권한이 없음
+> ALL_PICKED: 3마리를 모두 뽑음
 > ```
 ***
