@@ -47,6 +47,7 @@
 > wallpaperId: number;
 > floorId: number;
 > title: string;
+> description?: string:
 > objects: {
 >   id: number;
 >   xLocation: number;
@@ -68,6 +69,51 @@
 > ```
 > Error Message
 > ```
+> ```
+***
+
+#### [GET] /map/profile
+> Request
+> ```
+> mapId: number;
+> ```
+> Response
+> ```
+> mapId: number;
+> ```
+> Error Message
+> ```
+> NOT_FOUND: 요청한 프로필이 존재하지 않음
+> ```
+***
+#### [POST] /map/profile
+> Request
+> ```
+> title: string;
+> description?: string
+> ```
+> Response
+> ```
+> mapId: number;
+> ```
+> Error Message
+> ```
+> ```
+***
+
+#### [PUT] /map/profile
+> Request
+> ```
+> mapId: number;
+> ```
+> Response
+> ```
+> UPDATE_SUCCESS: 프로필 업데이트 성공
+> ```
+> Error Message
+> ```
+> NOT_FOUND_PROFILE: 업데이트할 프로필이 존재하지 않음
+> NO_PERMISSION: 프로필 업데이트 권한이 없음
 > ```
 ***
 
@@ -165,5 +211,20 @@
 > NOT_FOUND: 맵 or 고양이를 찾을 수 없음
 > NO_PERMISSION: 맵에 대한 대표 고양이 설정 권한이 없음
 > ALREADY_SET_HEAD: 이미 대표 고양이로 설정 되어있음
+> ```
+***
+
+### upload
+#### [POST] /upload
+> Request
+> ```
+> image: file;
+> ```
+> Response
+> ```
+> url: string;
+> ```
+> Error Message
+> ```
 > ```
 ***
