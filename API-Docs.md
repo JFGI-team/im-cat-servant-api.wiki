@@ -71,3 +71,26 @@
 ***
 
 ### Object
+#### [GET] /object/list
+> Request
+> ```
+> searchKeyword: string;
+> category: string;
+> limit: number;
+> lastMapId: number;
+> ```
+> Response
+> ```
+> totalCount: number;
+> objects: {
+>   objectId: number;
+>   imageUrl: string;
+>   name: string;
+> }[];
+> ```
+> Error Message
+> ```
+> NOT_FOUND_SEARCH_RESULT: 검색 결과가 없음
+> INVALID_LAST_MAP_ID: 유효하지 않는 lastMapId
+> ```
+***
