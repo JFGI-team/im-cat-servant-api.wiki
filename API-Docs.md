@@ -129,3 +129,23 @@
 > ALL_PICKED: 3마리를 모두 뽑음
 > ```
 ***
+
+#### [GET] /object/cat/list
+> Request
+> ```
+> mapId: number;
+> ```
+> Response
+> ```
+> cats: {
+>   catId: number;
+>   catName: number;
+>   imageUrl: number;
+>   isMain: 'T' | 'F';
+> }[];
+> ```
+> Error Message
+> ```
+> NO_PERMISSION: 맵에 대한 고양이 조회 권한이 없음
+> ```
+***
