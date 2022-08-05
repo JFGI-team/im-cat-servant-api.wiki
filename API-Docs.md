@@ -27,11 +27,11 @@
 > ```
 > totalCount: number;
 > maps: {
-> mapId: number;
-> title: string;
-> userId: number;
-> nickname: string;
-> previewImageUrl: string;
+>  mapId: number;
+>  title: string;
+>  userId: number;
+>  nickname: string;
+>  previewImageUrl: string;
 > }[]
 > ```
 > Error Message
