@@ -40,5 +40,34 @@
 > INVALID_LAST_MAP_ID : 유효하지 않는 lastMapId 
 > ```
 ***
+#### [POST] /map
+> Request
+> ```
+> wallpaperId: number;
+> floorId: number;
+> title: string;
+> objects: {
+>   id: number;
+>   xLocation: number;
+>   yLocation: number;
+>   link: string;
+>   color: string;
+>   direction: string;
+> }[];
+> cats: {
+>   id: number;
+>   x_location: number;
+>   y_location: number;
+>   name: string;
+> }[];
+> ```
+> Response
+> ```
+> mapId: number;
+> ```
+> Error Message
+> ```
+> ```
+***
 
 ### Object
