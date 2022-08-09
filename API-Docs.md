@@ -15,6 +15,30 @@
 > ```
 ***
 
+#### [GET] /user/map/list
+> Request
+> ```
+> limit: number;
+> lastMapId?: number;
+> ```
+> Response
+> ```
+> totalCount: number;
+> maps: {
+>   mapId: number;
+>   title: string;
+>   userId: number;
+>   nickname: string;
+>   previewImageUrl: string;
+> }[];
+> ```
+> Error Message
+> ```
+> NOT_FOUND_MAP: 맵이 존재하지 않음
+> INVALID_LAST_MAP_ID : 유효하지 않는 lastMapId 
+> ```
+***
+
 ### Map
 #### [GET] /map/list
 > Request
