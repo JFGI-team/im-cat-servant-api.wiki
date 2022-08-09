@@ -21,7 +21,7 @@
 > ```
 > searchKeyword?: string;
 > limit: number;
-> lastMapId: number;
+> lastMapId?: number;
 > ```
 > Response
 > ```
@@ -140,7 +140,7 @@
 > searchKeyword?: string;
 > category?: string;
 > limit: number;
-> lastMapId: number;
+> lastMapId?: number;
 > ```
 > Response
 > ```
